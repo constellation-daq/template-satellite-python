@@ -17,7 +17,7 @@ variables:
     - python3 -m venv venv
     - source venv/bin/activate
     - pip install --upgrade pip setuptools
-    - pip install --no-build-isolation -e .[dev]
+    - pip install --no-build-isolation -e . --group dev
 
 .python-3.11:
   image: tollerort.desy.de/hub.docker.com/python:3.11
